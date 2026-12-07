@@ -74,6 +74,45 @@
     "title": "Blog",
     "posts": [
       {
+        "title": "‘Ik ben omdat wij zijn’. Durf jij het aan?",
+        "excerpt": "Een filosofische ontdekkingstocht naar ubuntu leiderschap: de Ander als vertrekpunt én focus van leiderschap.",
+        "date": "December 7, 2026",
+        "author": "Hans Valkenburg",
+        "slug": "ik-ben-omdat-wij-zijn",
+        "cover": "/uploads/ubuntu-leiderschap-cover.webp",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "We leven in een ongekend geïndividualiseerde massamaatschappij, waarin economisch gewin een absoluut doel is geworden. Het beheerst alle facetten van onze samenleving, van dagelijks taalgebruik tot (geo)politiek. Maar deze orde van competitie en zelfzucht laat de mens verweesd, verward en vermoeid achter."
+          },
+          {
+            "type": "text",
+            "text": "Want het individu is helemaal niet de maat der dingen. De mens op zichzelf is niets. Zo komt hij niet ter wereld en zo kan hij niet eens overleven. Ethiek is dan ook altijd gericht geweest op de gemeenschap. De goede samenleving. Van de Griekse polis tot het Schotse vissersdorp, waarnaar de filosoof Alasdair MacIntyre in zijn werk verwijst. Het is dan ook niet vreemd dat ook ubuntu, als Afrikaanse levensfilosofie van de community, juist nu opkomt in de media. Haar ‘ik ben omdat wij zijn’ resoneert bij ons allen diep van binnen."
+          },
+          {
+            "type": "text",
+            "text": "De mens anno nu is logischerwijs weer op zoek naar inbedding in een herkenbare gemeenschap. Zonder goed leiderschap, gericht op de goede samenleving, kan dit ontaarden in destructieve haat en polarisatie. Voorbeelden zijn helaas overbodig..."
+          },
+          {
+            "type": "text",
+            "text": "Ubuntu leiderschap wil dat proces cónstructief vormgeven door niet het zelf, maar de context, de gemeenschap, de Ander (met een hoofdletter) als vertrekpunt én focus te hanteren voor leiderschap."
+          },
+          {
+            "type": "text",
+            "text": "Ubuntu leiderschap biedt geen makkelijke antwoorden. Sterker, het vraagt radicale zelfdiscipline en compassie, om met alles wat je in je hebt de Ander (weer) te zien. Dit vraagt oefening. Ubuntu leiderschap komt met vallen en opstaan. Durf je het aan?"
+          },
+          {
+            "type": "text",
+            "text": "Deze presentatie is een filosofische ontdekkingstocht naar ubuntu leiderschap is. Ik ben benieuwd wat jij ervan vindt!"
+          },
+          {
+            "type": "link",
+            "label": "Bekijk de presentatie (PDF)",
+            "url": "/uploads/ubuntu-leiderschap-presentatie.pdf"
+          }
+        ]
+      },
+      {
         "date": "November 21, 2026",
         "slug": "ubuntu-leadership-leading-through-a-relationship-with-the-other",
         "cover": "/uploads/1795263079441-IMG_1529.webp",

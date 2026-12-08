@@ -74,8 +74,8 @@
     "title": "Blog",
     "posts": [
       {
-        "title": "‘Ik ben omdat wij zijn’. Durf jij het aan?",
-        "excerpt": "Een filosofische ontdekkingstocht naar ubuntu leiderschap: de Ander als vertrekpunt én focus van leiderschap.",
+        "title": "‘I am because we are’. Do you dare?",
+        "excerpt": "A philosophical journey into ubuntu leadership: the Other as the starting point and focus of leadership.",
         "date": "December 7, 2026",
         "author": "Hans Valkenburg",
         "slug": "ik-ben-omdat-wij-zijn",
@@ -83,31 +83,31 @@
         "blocks": [
           {
             "type": "text",
-            "text": "We leven in een ongekend geïndividualiseerde massamaatschappij, waarin economisch gewin een absoluut doel is geworden. Het beheerst alle facetten van onze samenleving, van dagelijks taalgebruik tot (geo)politiek. Maar deze orde van competitie en zelfzucht laat de mens verweesd, verward en vermoeid achter."
+            "text": "We live in an unprecedentedly individualised mass society, in which economic gain has become an absolute goal. It dominates every facet of our society, from everyday language to (geo)politics. But this order of competition and selfishness leaves people orphaned, confused and exhausted."
           },
           {
             "type": "text",
-            "text": "Want het individu is helemaal niet de maat der dingen. De mens op zichzelf is niets. Zo komt hij niet ter wereld en zo kan hij niet eens overleven. Ethiek is dan ook altijd gericht geweest op de gemeenschap. De goede samenleving. Van de Griekse polis tot het Schotse vissersdorp, waarnaar de filosoof Alasdair MacIntyre in zijn werk verwijst. Het is dan ook niet vreemd dat ook ubuntu, als Afrikaanse levensfilosofie van de community, juist nu opkomt in de media. Haar ‘ik ben omdat wij zijn’ resoneert bij ons allen diep van binnen."
+            "text": "Because the individual is not the measure of all things at all. A human being on their own is nothing. That is not how we come into the world, and it is not even how we can survive. Ethics has therefore always been directed at the community. The good society. From the Greek polis to the Scottish fishing village that the philosopher Alasdair MacIntyre refers to in his work. So it is no surprise that ubuntu, the African life philosophy of community, is surfacing in the media right now. Its ‘I am because we are’ resonates deep within all of us."
           },
           {
             "type": "text",
-            "text": "De mens anno nu is logischerwijs weer op zoek naar inbedding in een herkenbare gemeenschap. Zonder goed leiderschap, gericht op de goede samenleving, kan dit ontaarden in destructieve haat en polarisatie. Voorbeelden zijn helaas overbodig..."
+            "text": "People today are, logically, searching again for a place in a recognisable community. Without good leadership, aimed at the good society, this can degenerate into destructive hatred and polarisation. Sadly, examples are hardly needed..."
           },
           {
             "type": "text",
-            "text": "Ubuntu leiderschap wil dat proces cónstructief vormgeven door niet het zelf, maar de context, de gemeenschap, de Ander (met een hoofdletter) als vertrekpunt én focus te hanteren voor leiderschap."
+            "text": "Ubuntu leadership wants to shape that process *constructively*, by taking not the self, but the context, the community, the Other (with a capital O) as both the starting point *and* the focus of leadership."
           },
           {
             "type": "text",
-            "text": "Ubuntu leiderschap biedt geen makkelijke antwoorden. Sterker, het vraagt radicale zelfdiscipline en compassie, om met alles wat je in je hebt de Ander (weer) te zien. Dit vraagt oefening. Ubuntu leiderschap komt met vallen en opstaan. Durf je het aan?"
+            "text": "Ubuntu leadership offers no easy answers. In fact, it demands radical self-discipline and compassion, to see the Other (again) with everything you have in you. This takes practice. Ubuntu leadership comes with falling and getting up again. Do you dare?"
           },
           {
             "type": "text",
-            "text": "Deze presentatie is een filosofische ontdekkingstocht naar ubuntu leiderschap. Ik ben benieuwd wat jij ervan vindt!"
+            "text": "This presentation is a philosophical journey into ubuntu leadership. I am curious what you think of it!"
           },
           {
             "type": "link",
-            "label": "Bekijk de presentatie (PDF)",
+            "label": "View the presentation (PDF)",
             "url": "/uploads/ubuntu-leiderschap-presentatie.pdf"
           }
         ]
